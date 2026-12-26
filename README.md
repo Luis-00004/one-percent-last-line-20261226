@@ -9,11 +9,11 @@ Luis's entry for the make.fun bounty
 one dramatic, funny last line from a phone at 1% battery, under 160
 characters of clean everyday humor.
 
-> At 1%, I'll be your flashlight while you hunt my charger—my last light, spent finding my own rescue.
+> At 1%, I'm not dying—I'm a flashlight now. Point me at the couch cushions; my charger is in there somewhere.
 
-The angle: the dying phone spends its final light as a flashlight,
-helping its owner hunt for the very charger that could save it — its
-last light, spent finding its own rescue.
+The angle: the dying phone rebrands itself as a flashlight and asks
+to be pointed at the couch cushions, where its charger is hiding —
+spending its last light searching for its own rescue.
 
 ## Run
 
